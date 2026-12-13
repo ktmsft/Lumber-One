@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 — 2026-12-13
+
+- Updated for patch 12.1.7.
+
 ## 1.0.4 — 2026-09-15
 
 - Only re-reads the bags that changed, which matters most at the bank.
